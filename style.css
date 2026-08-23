@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+    width: 100%;
+    height: 100vh;
+    background-color: blueviolet;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box {
+    width: 90%;
+    max-width: 400px;
+    background-color: aliceblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px 10px;
+    text-align: center;
+    border-radius: 10px;
+    gap: 10px;
+}
+
+.text {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    width: 80%;
+}
+
+.input {
+    padding: 10px;
+    width: 100%;
+
+}
+
+.button {
+    padding: 7px;
+    background-color: purple;
+    color: aliceblue;
+    outline: none;
+    border: none;
+    border-radius: 10px;
+}
+
+.image {
+    margin-top: 20px;
+    opacity: 0;
+    height: 0;
+    transition: all ease-in 0.4s;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.show {
+    opacity: 1;
+    height: 210px;
+    transition: all ease-in 0.4s;
+}
+
+.download-btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 8px 18px;
+    background-color: purple;
+    color: aliceblue;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.download-btn:hover {
+    background-color: #5a0080;
+    transform: translateY(-2px);
+}
